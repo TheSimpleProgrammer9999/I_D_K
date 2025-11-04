@@ -1,0 +1,23 @@
+h1 {
+    font-family: sans-serif;
+}
+
+h2 {
+    font-family: sans-serif;
+}
+
+p {
+    font-family: cursive;
+    font-size: 20px;
+}
+
+button {
+    border-radius: 10px;
+    width: 180px;
+    height: 90px;
+    font-size: 30px;
+}
+
+button:hover {
+    background-color: rgb(45, 63, 112)
+}
